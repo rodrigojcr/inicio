@@ -1,0 +1,52 @@
+/* ----------------------------------------------------
+   Estilos Globais e Gradientes
+------------------------------------------------------- */
+
+/* Fundo em gradiente suave para o corpo do portfólio */
+.gradient-bg {
+    background: radial-gradient(circle at top right, rgba(30, 41, 59, 0.08), transparent),
+                radial-gradient(circle at bottom left, rgba(14, 116, 144, 0.05), transparent);
+}
+
+/* Gradiente escuro do cabeçalho da página */
+.hero-gradient {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+/* ----------------------------------------------------
+   Animações
+------------------------------------------------------- */
+
+/* Rotação lenta dos círculos e órbitas geométricas */
+.animate-orbit {
+    animation: spin 120s linear infinite;
+}
+
+@keyframes spin {
+    100% { 
+        transform: rotate(360deg); 
+    }
+}
+
+/* ----------------------------------------------------
+   Grelha de Recursos e Filtragem Fluida
+------------------------------------------------------- */
+
+/* Transições de opacidade e escala para a filtragem suave de cards */
+.resource-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Esconde os cards sem desorganizar a estrutura da grelha (Grid) */
+.resource-card.hidden-card {
+    opacity: 0;
+    transform: scale(0.9) translateY(12px);
+    position: absolute;
+    pointer-events: none;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+    border: none;
+}
