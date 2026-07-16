@@ -106,11 +106,11 @@
         </div>
     </header>
 
-    <!-- Seção de Estatísticas -->
+    <!-- Seção de Estatísticas (Atualizada com 11 recursos totais e 9 no MEC RED) -->
     <section class="max-w-5xl mx-auto px-4 -mt-8 relative z-20">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white p-6 rounded-2xl shadow-md border border-slate-100 text-center">
             <div class="p-3">
-                <p id="totalCount" class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">10</p>
+                <p id="totalCount" class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">11</p>
                 <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1">💻 Recursos Disponíveis</p>
             </div>
             <div class="p-3 border-l border-slate-100">
@@ -118,7 +118,7 @@
                 <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1">🔓 Código Aberto / REA</p>
             </div>
             <div class="p-3 border-l border-slate-100">
-                <p class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">7</p>
+                <p class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">9</p>
                 <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1">👁️ Recursos no MEC RED</p>
             </div>
             <div class="p-3 border-l border-slate-100 flex flex-col items-center justify-center">
@@ -175,11 +175,11 @@
             </div>
         </div>
 
-        <!-- Grade de Recursos (Ordenados Alfabeticamente com Cores Revesadas) -->
+        <!-- Grade de Recursos (Ordenados Alfabeticamente) -->
         <div id="resourcesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             
-            <!-- 1. Aventura das Letras e dos Números (Roxo) -->
-            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-purple-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Aventura das Letras e dos Números" data-status="teste">
+            <!-- 1. Aventura das Letras e dos Números (Roxo) - ATUALIZADO: MEC RED -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-purple-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Aventura das Letras e dos Números" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
                         <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
@@ -187,8 +187,8 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                             </svg>
                         </div>
-                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
-                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span> Versão em Teste
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
                         </span>
                     </div>
                     <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-purple-600 transition-colors flex items-center gap-1.5">
@@ -271,36 +271,7 @@
                 </div>
             </div>
 
-            <!-- 4. Os Fatos da História (Rosa) - NOVO JOGO -->
-            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-rose-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Os Fatos da História" data-status="teste">
-                <div class="p-6 flex-grow">
-                    <div class="flex justify-between items-start mb-4">
-                        <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <circle cx="12" cy="12" r="10" stroke-width="2"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                            </svg>
-                        </div>
-                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
-                            <span class="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse"></span> Novo Recurso
-                        </span>
-                    </div>
-                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-rose-600 transition-colors flex items-center gap-1.5">
-                        Os Fatos da História ⏳
-                    </h3>
-                    <p class="text-slate-600 text-sm leading-relaxed">
-                        Uma empolgante linha do tempo interativa e gamificada projetada para testar e consolidar conhecimentos sobre os principais eventos que moldaram a história da humanidade.
-                    </p>
-                </div>
-                <div class="px-6 pb-6 pt-2">
-                    <a href="https://rodrigocpgeo-pixel.github.io/fatosdahistoria/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-rose-600 hover:bg-rose-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-rose-200 focus:outline-none">
-                        Acessar Recurso
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- 5. Jogo das Coordenadas Geográficas (Esmeralda) -->
+            <!-- 4. Jogo das Coordenadas Geográficas (Esmeralda) -->
             <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-emerald-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Jogo das Coordenadas Geográficas" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
@@ -328,7 +299,7 @@
                 </div>
             </div>
 
-            <!-- 6. Jogo das Direções Cardeais (Céu) -->
+            <!-- 5. Jogo das Direções Cardeais (Céu) -->
             <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-sky-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Jogo das Direções Cardeais" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
@@ -357,8 +328,37 @@
                 </div>
             </div>
 
-            <!-- 7. Quebra-Cabeça do Brasil (Roxo) -->
-            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-purple-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Quebra-Cabeça do Brasil" data-status="teste">
+            <!-- 6. Os Fatos da História (Rosa) - ATUALIZADO: Versão em Teste (Formatação igual ao MEC RED) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-rose-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Os Fatos da História" data-status="teste">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 animate-pulse"></span> Versão em Teste
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-rose-600 transition-colors flex items-center gap-1.5">
+                        Os Fatos da História ⏳
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Uma empolgante linha do tempo interativa e gamificada projetada para testar e consolidar conhecimentos sobre os principais eventos que moldaram a história da humanidade.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/fatosdahistoria/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-rose-600 hover:bg-rose-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-rose-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 7. Quebra-Cabeça do Brasil (Roxo) - ATUALIZADO: MEC RED -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-purple-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Quebra-Cabeça do Brasil" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
                         <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
@@ -366,8 +366,8 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7M18.5 2.5a2.121 2.121 0 113 3L12 15l-4 1 1-4 9.5-9.5z" />
                             </svg>
                         </div>
-                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
-                            <span class="w-1.5 h-1.5 rounded-full bg-purple-400"></span> Versão em Teste
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
                         </span>
                     </div>
                     <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-purple-600 transition-colors flex items-center gap-1.5">
@@ -385,7 +385,36 @@
                 </div>
             </div>
 
-            <!-- 8. Simulador do Sistema Solar 2D (Índigo) -->
+            <!-- 8. Regiões de Jacareí (Teal) - NOVO RECURSO (Versão em Teste) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-teal-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Regiões de Jacareí" data-status="teste">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 animate-pulse"></span> Versão em Teste
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-teal-600 transition-colors flex items-center gap-1.5">
+                        Regiões de Jacareí 🗺️
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Jogo pedagógico focado no estudo socioespacial e na divisão regional de Jacareí-SP. Ideal para compreender a geografia local e a organização territorial do município.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/regioesjacarei/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-teal-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 9. Simulador do Sistema Solar 2D (Índigo) -->
             <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-indigo-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Simulador do Sistema Solar 2D" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
@@ -416,7 +445,7 @@
                 </div>
             </div>
 
-            <!-- 9. Simulador do Sistema Solar 3D (Âmbar) -->
+            <!-- 10. Simulador do Sistema Solar 3D (Âmbar) -->
             <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-amber-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Simulador do Sistema Solar 3D" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
@@ -446,7 +475,7 @@
                 </div>
             </div>
 
-            <!-- 10. Sistema Sol-Terra-Lua (Céu) -->
+            <!-- 11. Sistema Sol-Terra-Lua (Céu) -->
             <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-sky-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Sistema Sol-Terra-Lua" data-status="mec">
                 <div class="p-6 flex-grow">
                     <div class="flex justify-between items-start mb-4">
@@ -584,7 +613,7 @@
                 }
             });
 
-            // Atualiza o contador de visibilidade
+            // Atualiza o contador de visibilidade dinamicamente ao buscar/filtrar
             document.getElementById('totalCount').innerText = visibleCount;
 
             // Exibir/ocultar aviso de sem resultados
