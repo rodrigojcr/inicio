@@ -546,6 +546,712 @@
                     </a>
                 </div>
             </div>
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio REA-RP | Dr. Rodrigo da Cunha Pacheco</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg {
+            background: radial-gradient(circle at top right, rgba(30, 41, 59, 0.08), transparent),
+                        radial-gradient(circle at bottom left, rgba(14, 116, 144, 0.05), transparent);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .animate-orbit {
+            animation: spin 120s linear infinite;
+        }
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col gradient-bg selection:bg-cyan-500 selection:text-white">
+
+    <!-- Barra Superior Informativa -->
+    <div class="bg-gradient-to-r from-cyan-700 via-slate-800 to-cyan-700 text-white py-2 px-4 text-center text-xs md:text-sm font-semibold tracking-wide shadow-sm flex items-center justify-center gap-2">
+        <span>🚀</span>
+        <span>Resultado de Pesquisa Científica & Experiência no Ensino</span>
+        <span class="hidden md:inline">• Contribuição para a Educação</span>
+    </div>
+
+    <!-- Header / Seção Hero -->
+    <header class="hero-gradient text-white py-16 px-4 md:px-8 relative overflow-hidden shadow-lg">
+        <!-- Linhas e Órbitas Abstratas de Fundo -->
+        <div class="absolute -right-16 -top-16 w-96 h-96 opacity-10 pointer-events-none animate-orbit">
+            <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="0.3" class="w-full h-full text-cyan-400">
+                <circle cx="50" cy="50" r="45" stroke-dasharray="2,2" />
+                <circle cx="50" cy="50" r="35" />
+                <circle cx="50" cy="50" r="25" stroke-dasharray="1,1" />
+                <circle cx="50" cy="50" r="15" />
+                <line x1="50" y1="5" x2="50" y2="95" />
+                <line x1="5" y1="50" x2="95" y2="50" />
+                <line x1="18.2" y1="18.2" x2="81.8" y2="81.8" />
+                <line x1="18.2" y1="81.8" x2="81.8" y2="18.2" />
+            </svg>
+        </div>
+
+        <div class="max-w-5xl mx-auto relative z-10 flex flex-col md:flex-row items-center gap-8">
+            <div class="flex-shrink-0 relative">
+                <div class="absolute inset-0 bg-cyan-500 rounded-full blur-md opacity-30 select-none"></div>
+                <img src="https://github.com/rodrigocpgeo-pixel.png" 
+                     alt="Foto de Dr. Rodrigo da Cunha Pacheco" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/150x150/0e7490/ffffff?text=RP';"
+                     class="w-24 h-24 md:w-32 md:h-32 rounded-full object-cover shadow-lg border-4 border-slate-700/80 relative z-10 select-none bg-slate-800" />
+            </div>
+
+            <div class="text-center md:text-left flex-grow">
+                <div class="inline-flex items-center gap-1.5 bg-cyan-500/20 text-cyan-300 px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase mb-3 border border-cyan-500/30">
+                    <span class="animate-pulse text-cyan-400">✨</span> Recursos Educacionais Abertos (REA)
+                </div>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold font-heading tracking-tight mb-2">
+                    Plataforma REA-RP
+                </h1>
+                <p class="text-cyan-400 font-semibold text-sm md:text-base mb-4 font-heading flex items-center justify-center md:justify-start gap-2">
+                    <span>🎓 Rodrigo da Cunha Pacheco | Doutor em Ciências (Geografia Física)</span>
+                    <span class="text-slate-600">|</span>
+                    <span>🏫 Professor & Pesquisador no IFSP</span>
+                </p>
+                <p class="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl">
+                    Entusiasta da tecnologia e desenvolvimento de recursos educacionais digitais interativos. Dedica parte de suas pesquisas para o aprimoramento da educação por meio da produção de recursos abertos e gratuitos.
+                </p>
+                
+                <div class="mt-5 flex flex-wrap justify-center md:justify-start gap-3">
+                    <a href="mailto:rodrigo.pacheco@ifsp.edu.br" class="inline-flex items-center gap-2 bg-slate-800/80 hover:bg-slate-800 text-cyan-300 hover:text-cyan-200 font-medium py-2 px-4 rounded-xl text-xs md:text-sm transition-all duration-200 border border-slate-700/50 shadow-sm">
+                        <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 00-2-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        rodrigo.pacheco@ifsp.edu.br
+                    </a>
+
+                    <a href="https://www.instagram.com/rodrigo.c.pacheco/" class="inline-flex items-center gap-2 bg-slate-800/80 hover:bg-slate-800 text-cyan-300 hover:text-cyan-200 font-medium py-2 px-4 rounded-xl text-xs md:text-sm transition-all duration-200 border border-slate-700/50 shadow-sm">
+                        <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 00-2-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        Instagram
+                    </a>
+
+                      <a href="https://mecred.mec.gov.br/perfil/48014" class="inline-flex items-center gap-2 bg-slate-800/80 hover:bg-slate-800 text-cyan-300 hover:text-cyan-200 font-medium py-2 px-4 rounded-xl text-xs md:text-sm transition-all duration-200 border border-slate-700/50 shadow-sm">
+                        <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 00-2-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        MECRED
+                    </a>
+                        
+                    <a href="sobre.html" class="inline-flex items-center gap-2 bg-cyan-600 hover:bg-cyan-500 text-white font-semibold py-2 px-4 rounded-xl border border-cyan-400/30 shadow-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-cyan-300/60">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Sobre o Projeto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Estatísticas (Atualizada com 11 recursos totais e 9 no MEC RED) -->
+    <section class="max-w-5xl mx-auto px-4 -mt-8 relative z-20">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white p-6 rounded-2xl shadow-md border border-slate-100 text-center">
+            <div class="p-3">
+                <p id="totalCount" class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">12</p>
+                <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1">💻 Recursos Disponíveis</p>
+            </div>
+            <div class="p-3 border-l border-slate-100">
+                <p class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">100%</p>
+                <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1">🔓 Código Aberto / REA</p>
+            </div>
+            <div class="p-3 border-l border-slate-100">
+                <p class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">9</p>
+                <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1">👁️ Recursos no MEC RED</p>
+            </div>
+            <div class="p-3 border-l border-slate-100 flex flex-col items-center justify-center">
+                <p class="text-2xl md:text-3xl font-extrabold text-cyan-600 font-heading">1 Artigo</p>
+                <p class="text-[11px] md:text-xs text-slate-500 uppercase font-bold tracking-wider mt-1 mb-1">📝 Divulgado</p>
+                
+                <a href="https://revistatopicos.com.br/artigos/cocriacao-docente-de-recursos-educacionais-digitais-mediada-por-inteligencia-artificial-o-caso-do-simulador-do-sistema-solar-na-plataforma-mec-red"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-1.5 bg-cyan-600 hover:bg-cyan-500 text-white text-[10px] font-semibold py-1 px-2.5 rounded-lg transition-colors">
+                    Acessar
+                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3h7m0 0v7m0-7L10 14"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5v14h14"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-5xl mx-auto px-4 py-12 flex-grow w-full">
+        
+        <div class="text-center mb-10">
+            <h2 class="text-2xl md:text-3xl font-bold font-heading text-slate-900 mb-3 flex items-center justify-center gap-2">
+                🧭 Exploradores & Ferramentas Educacionais
+            </h2>
+            <p class="text-slate-600 max-w-2xl mx-auto text-sm md:text-base">
+                Simuladores e jogos pedagógicos desenvolvidos de forma aberta para facilitar o entendimento de conceitos complexos. Clique nos recursos para testar o potencial de transformação para o seu conhecimento!
+            </p>
+            <div class="w-16 h-1 bg-cyan-600 mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Barra de Busca & Filtros Dinâmicos -->
+        <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100 flex flex-col md:flex-row gap-4 items-center justify-between mb-8">
+            <div class="relative w-full md:w-80">
+                <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-slate-400">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </span>
+                <input type="text" id="searchInput" placeholder="Pesquisar recurso..." class="w-full pl-9 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:bg-white transition-all">
+            </div>
+            <div class="flex flex-wrap gap-1.5 w-full md:w-auto">
+                <button onclick="filterType('all')" id="btn-all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-cyan-600 text-white shadow-sm transition-colors">
+                    Todos
+                </button>
+                <button onclick="filterType('mec')" id="btn-mec" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">
+                    MEC RED
+                </button>
+                <button onclick="filterType('teste')" id="btn-teste" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors">
+                    Em Teste
+                </button>
+            </div>
+        </div>
+
+        <!-- Grade de Recursos (Ordenados Alfabeticamente) -->
+        <div id="resourcesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- 1. Aventura das Letras e dos Números (Roxo) - ATUALIZADO: MEC RED -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-purple-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Aventura das Letras e dos Números" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-purple-600 transition-colors flex items-center gap-1.5">
+                        Aventura das Letras e dos Números 📝
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Jogo pedagógico para incentivar e consolidar a alfabetização, o letramento e o reconhecimento de sequências numéricas. Disponível em Português, Espanhol e Inglês.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/aventura-das-letras-e-dos-numeros/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-purple-600 hover:bg-purple-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-purple-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 2. Criador de Mapa Mental (Índigo) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-indigo-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Criador de Mapa Mental" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="3" stroke-width="2"/>
+                                <circle cx="5" cy="5" r="2" stroke-width="2"/>
+                                <circle cx="19" cy="5" r="2" stroke-width="2"/>
+                                <circle cx="5" cy="19" r="2" stroke-width="2"/>
+                                <circle cx="19" cy="19" r="2" stroke-width="2"/>
+                                <line x1="7" y1="7" x2="10" y2="10" stroke-width="2"/>
+                                <line x1="17" y1="7" x2="14" y2="10" stroke-width="2"/>
+                                <line x1="7" y1="17" x2="10" y2="14" stroke-width="2"/>
+                                <line x1="17" y1="17" x2="14" y2="14" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-indigo-600 transition-colors flex items-center gap-1.5">
+                        Criador de Mapa Mental 🧠
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ferramenta interativa de mapeamento cognitivo que permite a síntese visual de conceitos complexos, ideal para a fixação ativa de conteúdos estruturados.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/criador-de-mapa-mental/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-indigo-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3. Explorador de Estações do Ano (Âmbar) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-amber-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Explorador de Estações do Ano" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="5" stroke-width="2"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M5.64 18.36l-1.42 1.42M19.78 4.22l-1.42 1.42"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-amber-600 transition-colors flex items-center gap-1.5">
+                        Explorador de Estações do Ano ☀️
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Um simulador focado na representação dos ciclos das estações climáticas, explorando o plano de translação terrestre e a insolação planetária diferenciada.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/Explorador-estacoes-do-ano" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-amber-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 4. Jogo das Coordenadas Geográficas (Esmeralda) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-emerald-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Jogo das Coordenadas Geográficas" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-emerald-600 transition-colors flex items-center gap-1.5">
+                        Jogo das Coordenadas Geográficas 🗺️
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Abordagem gamificada criada para exercitar a leitura cartográfica e a localização global através do domínio prático de latitude e longitude. É também uma aplicação do conhecimento matemático.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/jogo-das-coordenadas-geograficas/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-emerald-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 5. Jogo das Direções Cardeais (Céu) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-sky-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Jogo das Direções Cardeais" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-sky-600 transition-colors flex items-center gap-1.5">
+                        Jogo das Direções Cardeais 🧭
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Um jogo interativo e lúdico projetado para auxiliar os estudantes no desenvolvimento de habilidades de orientação espacial e identificação das direções cardeais.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/jogo-das-direcoes-cardeais/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-sky-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6. Os Fatos da História (Rosa) - ATUALIZADO: Versão em Teste (Formatação igual ao MEC RED) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-rose-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Os Fatos da História" data-status="teste">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 animate-pulse"></span> Versão em Teste
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-rose-600 transition-colors flex items-center gap-1.5">
+                        Os Fatos da História ⏳
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Uma empolgante linha do tempo interativa e gamificada projetada para testar e consolidar conhecimentos sobre os principais eventos que moldaram a história da humanidade.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/fatosdahistoria/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-rose-600 hover:bg-rose-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-rose-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 7. Quebra-Cabeça do Brasil (Roxo) - ATUALIZADO: MEC RED -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-purple-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Quebra-Cabeça do Brasil" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7M18.5 2.5a2.121 2.121 0 113 3L12 15l-4 1 1-4 9.5-9.5z" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-purple-600 transition-colors flex items-center gap-1.5">
+                        Quebra-Cabeça do Brasil 🧩
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Jogo interativo focado no reconhecimento e fixação político-territorial dos estados brasileiros, estimulando a memória visual e a aprendizagem de macrorregiões.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/brasil/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-purple-600 hover:bg-purple-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-purple-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 8. Regiões de Jacareí (Teal) - NOVO RECURSO (Versão em Teste) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-teal-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Regiões de Jacareí" data-status="teste">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-slate-100 text-slate-600 font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-slate-400 animate-pulse"></span> Versão em Teste
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-teal-600 transition-colors flex items-center gap-1.5">
+                        Regiões de Jacareí 🗺️
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Jogo pedagógico focado no estudo socioespacial e na divisão regional de Jacareí-SP. Ideal para compreender a geografia local e a organização territorial do município.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/regioesjacarei/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-teal-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 9. Simulador do Sistema Solar 2D (Índigo) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-indigo-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Simulador do Sistema Solar 2D" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                                <circle cx="12" cy="12" r="6" stroke-width="1.5" stroke-dasharray="3,3"/>
+                                <circle cx="12" cy="12" r="10" stroke-width="1.5"/>
+                                <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-indigo-600 transition-colors flex items-center gap-1.5">
+                        Simulador do Sistema Solar 2D 🪐
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Um modelo interativo detalhado do nosso Sistema Solar, proporcionando a exploração das órbitas planetárias e escalas reais de movimento translatório.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/SolarSystemSimulator/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-indigo-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 10. Simulador do Sistema Solar 3D (Âmbar) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-amber-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Simulador do Sistema Solar 3D" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v18M3 12h18" />
+                                <ellipse cx="12" cy="12" rx="9" ry="3" stroke-width="1.5" stroke="currentColor" fill="none" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-amber-600 transition-colors flex items-center gap-1.5">
+                        Simulador do Sistema Solar 3D 🚀
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Uma experiência tridimensional imersiva e completa para navegar no espaço, simulando com alta fidelidade e profundidade as órbitas dos corpos celestes.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/solarsystemsimulator3d/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-amber-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 11. Sistema Sol-Terra-Lua (Céu) -->
+            <div class="resource-card bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-sky-200 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group overflow-hidden" data-title="Sistema Sol-Terra-Lua" data-status="mec">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <ellipse cx="12" cy="12" rx="9" ry="5" stroke-width="2"/>
+                                <ellipse cx="12" cy="12" rx="4" ry="2" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="2" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Disponível no MEC RED
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-sky-600 transition-colors flex items-center gap-1.5">
+                        Sistema Sol-Terra-Lua 🌍
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Representação espacial do arranjo dinâmico entre corpos celestes. Excelente para o ensino prático de fases lunares, marés e mecânica espacial básica.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/Sun-Earth-Moon-System/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm focus:ring-2 focus:ring-sky-200 focus:outline-none">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+<!-- Jogo: Quebra-Cabeça do mundo -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-amber-100 transition-all duration-300 flex flex-col group overflow-hidden resource-card animate-card" data-tags="teste jogos">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7M18.5 2.5a2.121 2.121 0 113 3L12 15l-4 1 1-4 9.5-9.5z" />
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Versão em Teste
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-amber-600 transition-colors flex items-center gap-1.5">
+                        Quebra-Cabeça do Mundo 🧩
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Jogo interativo focado no reconhecimento e fixação político-territorial dos países do mundo e dos continentes.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/planeta/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+ <!-- Laboratório Virtual Climatológico -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg hover:border-sky-100 transition-all duration-300 flex flex-col group overflow-hidden resource-card animate-card" data-tags="teste simuladores">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="17" cy="7" r="3" stroke-width="2"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 1v2m6 4h-2m-4 6a5 5 0 00-9.9 1A4 4 0 007 22h10a4 4 0 000-8h-.1"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full border border-emerald-200 uppercase tracking-wider shadow-sm flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Versão em Teste
+                        </span>
+                    </div>
+                    <h3 class="text-lg font-bold font-heading text-slate-900 mb-2 group-hover:text-sky-600 transition-colors flex items-center gap-1.5">
+                        Laboratório Virtual Climatológico (LVC) 🌦️
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Oficina interativa para explorar tipos climáticos, montar e interpretar climogramas e construir gráficos com dados personalizados.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <a href="https://rodrigocpgeo-pixel.github.io/lvc/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors duration-200 shadow-sm">
+                        Acessar Recurso
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Licenciamento Aberto Card (Estático) -->
+            <div class="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl shadow-sm text-white flex flex-col p-6 justify-between border border-slate-700" id="licensingCard">
+                <div>
+                    <span class="text-xs bg-slate-700 text-slate-300 font-semibold px-2.5 py-1 rounded-md uppercase tracking-wider">🔬 Compromisso</span>
+                    <h3 class="text-lg font-bold font-heading mt-3 mb-2 text-cyan-400">
+                        Licenciamento Aberto
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Estes recursos são licenciados de forma livre para o uso de professores, pesquisadores e estudantes de todo o mundo.
+                    </p>
+                    <div class="bg-slate-800/60 rounded-xl p-3 border border-slate-700/50 flex items-start gap-2.5">
+                        <svg class="w-4 h-4 text-cyan-400 mt-0.5 flex-shrink-0 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H18"></path>
+                        </svg>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-white block mb-0.5">Evolução Contínua:</strong>
+                            Os recursos estão em constante aprimoramento técnico e científico. Sugestões podem ser reportadas por e-mail.
+                        </p>
+                    </div>
+                </div>
+                <div class="mt-6 flex items-center gap-3 text-xs text-slate-400">
+                    <svg class="w-8 h-8 text-slate-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                    <span>Fomento à inovação na EPT pública e ao livre acesso digital.</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Mensagem de Nenhum Resultado Encontrado -->
+        <div id="noResults" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-100 shadow-sm mt-4">
+            <span class="text-4xl">🔍</span>
+            <h3 class="text-lg font-bold text-slate-800 mt-2">Nenhum recurso encontrado</h3>
+            <p class="text-slate-500 text-sm mt-1">Experimente mudar o termo pesquisado ou os filtros selecionados.</p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 px-4 border-t border-slate-800 text-center text-sm">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div>
+                <p class="font-semibold text-slate-300">&copy; 2026 Dr. Rodrigo da Cunha Pacheco</p>
+                <p class="text-xs text-slate-500 mt-1">Recursos Educacionais Digitais</p>
+            </div>
+            <div class="flex flex-col items-center md:items-end gap-2 text-xs text-slate-500">
+                <a href="mailto:rodrigo.pacheco@ifsp.edu.br" class="text-slate-400 hover:text-cyan-400 flex items-center gap-1.5 transition-colors font-medium">
+                    <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 00-2-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                    </svg>
+                    rodrigo.pacheco@ifsp.edu.br
+                </a>
+                <div class="flex items-center gap-2">
+                    <span>Criado de forma aberta com fins pedagógicos</span>
+                    <span>•</span>
+                    <a href="https://github.com/rodrigocpgeo-pixel" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">GitHub Perfil</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-5xl mx-auto mt-6 pt-6 border-t border-slate-800/60 text-left">
+            <p class="text-[11px] text-slate-500 leading-relaxed max-w-4xl mx-auto">
+                <strong>Aviso de Isenção de Responsabilidade (Disclaimer):</strong> O presente portfólio e as ferramentas interativas aqui listadas são frutos de projetos acadêmicos e pesquisas autorais conduzidas pelo autor. O código-fonte de cada aplicação é disponibilizado sob licenciamento aberto "como está" (<em>as-is</em>), sem garantias de qualquer natureza contra bugs, lentidões ou interrupções. Este espaço é uma iniciativa estritamente pedagógica e científica independente. Comentários, correções no código ou sugestões podem ser submetidos diretamente nos respectivos repositórios de cada projeto hospedados no GitHub ou por e-mail.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lógica de Busca e Filtragem Interativa -->
+    <script>
+        let currentFilter = 'all';
+
+        function filterType(type) {
+            currentFilter = type;
+            
+            // Atualizar classes ativas dos botões de filtro
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors';
+            });
+            
+            const activeBtn = document.getElementById(`btn-${type}`);
+            if (activeBtn) {
+                activeBtn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-cyan-600 text-white shadow-sm transition-colors';
+            }
+            
+            applyFilterAndSearch();
+        }
+
+        function applyFilterAndSearch() {
+            const searchQuery = document.getElementById('searchInput').value.trim().toLowerCase();
+            const cards = document.querySelectorAll('.resource-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const title = card.getAttribute('data-title').toLowerCase();
+                const status = card.getAttribute('data-status');
+                
+                const matchesSearch = title.includes(searchQuery);
+                const matchesFilter = (currentFilter === 'all') || (status === currentFilter);
+                
+                if (matchesSearch && matchesFilter) {
+                    card.style.display = 'flex';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Atualiza o contador de visibilidade dinamicamente ao buscar/filtrar
+            document.getElementById('totalCount').innerText = visibleCount;
+
+            // Exibir/ocultar aviso de sem resultados
+            const noResults = document.getElementById('noResults');
+            if (visibleCount === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+            }
+        }
+
+        // Listener para digitação no campo de busca
+        document.getElementById('searchInput').addEventListener('input', applyFilterAndSearch);
+    </script>
+
+</body>
+</html>
             
             <!-- Licenciamento Aberto Card (Estático) -->
             <div class="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl shadow-sm text-white flex flex-col p-6 justify-between border border-slate-700" id="licensingCard">
